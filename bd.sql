@@ -19,6 +19,13 @@
 -- Table structure for table `burndown_historial`
 --
 
+CREATE DATABASE IF NOT EXISTS scrument;
+USE scrument;
+
+CREATE USER IF NOT EXISTS 'userScrument'@'localhost' IDENTIFIED BY 'scrument123';
+GRANT ALL PRIVILEGES ON scrument.* TO 'userScrument'@'localhost';
+FLUSH PRIVILEGES;
+
 DROP TABLE IF EXISTS `burndown_historial`;
 /*!40101 SET @saved_cs_client     = @@character_set_client */;
 /*!50503 SET character_set_client = utf8mb4 */;
